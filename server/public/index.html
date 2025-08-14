@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- !! William M-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="icon" href="favicon.svg" />
+    <script src="./script/index.js" type="module"></script>
+    
+    <title>Recipes</title>
+  </head>
+  <body>
+    <div id="pageDiv">
+      <header>
+        <h1>Mac's recipe database</h1>
+      </header>
+      <main>
+        <article id="article">
+          <div id="recipeCardDiv"></div>
+        </article>
+        <aside>
+          <search id="search">
+            <div id="searchDiv" class="button">Search:</div>
+            <input
+              class="hidden searchTerm"
+              type="search"
+              id="searchTitle"
+              placeholder="Title"
+              aria-label="Search for recipe title."
+            />
+            <input
+              class="hidden searchTerm"
+              type="search"
+              id="searchInstructions"
+              placeholder="Instructions"
+              aria-label="Search for recipe instructions."
+            />
+            <input
+              class="hidden searchTerm"
+              type="search"
+              id="searchIngredients"
+              placeholder="Ingredients"
+              aria-label="Search for recipe ingredient."
+            />
+          </search>
+          <button id="newRecipeBtn" class="button">New Recipe</button>
+          <div id="recipes"></div>
+        </aside>
+      </main>
+
+      <footer><p>A footer should eventually live at the bottom of the page.</p></footer>
+    </div>
+
+  </body>
+</html>

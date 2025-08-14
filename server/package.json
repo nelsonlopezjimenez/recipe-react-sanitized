@@ -1,0 +1,26 @@
+{
+  "name": "backend-recipes",
+  "type": "module",
+  "version": "2.1.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js --config nodemon.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "William M",
+  "license": "ISC",
+  "description": "Recipe Database - JavaScript - no react.",
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "helmet": "^7.0.0",
+    "mongoose": "^8.8.3",
+    "morgan": "^1.10.0"
+  }
+}
